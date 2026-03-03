@@ -1,0 +1,44 @@
+Python Function with Parameters
+If you have experience in C/C++ or Java then you must be thinking about the return type of the function and data type of arguments. That is possible in Python as well (specifically for Python 3.5 and above).
+
+Python Function Syntax with Parameters
+
+ def function_name(parameter: data_type) -> return_type:
+    """Docstring"""
+    # body of the function
+    return expression
+The following example uses arguments and parameters that you will learn later in this article so you can come back to it again if not understood.
+
+
+def add(num1: int, num2: int) -> int:
+    """Add two numbers"""
+    num3 = num1 + num2
+
+    return num3
+
+# Driver code
+num1, num2 = 5, 15
+ans = add(num1, num2)
+print(f"The addition of {num1} and {num2} results {ans}.")
+Output:
+
+The addition of 5 and 15 results 20.
+Note: The following 
+def power(a,b):
+    return (a**b, b**a)
+
+a_to_b, b_to_a = power(2,5)
+print(a_to_b)
+print(b_to_a)
+
+def div_w_remainder(num, div):
+    
+    quotient = int(num/div)
+    remainder = num % div
+    
+    return (quotient, remainder)
+We will now consider several examples to test our function.
+
+q, r = div_w_remainder(17, 3)
+print('Quotient: ', q)
+print('Remainder:', r)
